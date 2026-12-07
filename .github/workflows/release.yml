@@ -20,6 +20,8 @@ jobs:
           changelog: CHANGELOG.md
           # Create a draft release.
           draft: true
+          # The tag does not need release notes in CHANGELOG.md.
+          allow-missing-changelog: true
 
   upload-assets:
     needs: create-release
