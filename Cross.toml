@@ -1,2 +1,5 @@
 [target.riscv64gc-unknown-linux-musl]
 image = "ghcr.io/cross-rs/riscv64gc-unknown-linux-musl:main"
+
+[target.powerpc64le-unknown-linux-musl]
+image = "ghcr.io/cross-rs/powerpc64le-unknown-linux-musl:main"
