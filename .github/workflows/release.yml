@@ -26,6 +26,7 @@ jobs:
   upload-assets:
     needs: create-release
     strategy:
+      continue-on-error: true
       matrix:
         include:
           - target: aarch64-unknown-linux-musl
